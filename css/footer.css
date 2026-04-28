@@ -1,0 +1,121 @@
+/* FOOTER */
+
+footer {
+    background-color: var(--darkblack);
+    border-top: 1px solid var(--red);
+    padding: 4rem 3rem 0 3rem;
+}
+
+#footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 2fr;
+    gap: 3rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-bottom: 3rem;
+}
+
+#footer-logo {
+    display: grid;
+    height: 50px;
+}
+
+.footer-col h3 {
+    font-size: 1rem;
+    letter-spacing: 2px;
+    color: var(--red);
+    margin-bottom: 1.2rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 0.6rem;
+}
+
+.footer-col ul li a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: var(--lightgrey);
+}
+
+#social-networks {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+#social-networks a {
+    font-size: 1rem;
+    color: var(--white);
+    text-decoration: none;
+    transition: transform 0.2s;
+    display: inline-block;
+}
+
+#social-networks a:hover {
+    transform: scale(1.2);
+    color: var(--lightgrey);
+}
+
+#newsletter-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+#newsletter-form input {
+    background-color: var(--black);
+    border: 1px solid var(--lightblack);
+    color: var(--white);
+    padding: 0.7rem 1rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#newsletter-form input:focus {
+    border-color: var(--red);
+}
+
+#newsletter-form input::placeholder {
+    color: var(--white);
+}
+
+#newsletter-form button {
+    background-color: var(--lightblack);
+    color: var(--white);
+    border: none;
+    padding: 0.75rem;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#newsletter-form button:hover {
+    background-color: var(--black);
+    color: var(--lightgrey);
+}
+
+#footer-bottom {
+    border-top: 1px solid var(--red);
+    text-align: center;
+    padding: 1.5rem 0;
+}
+
+#footer-bottom p {
+    color: var(--lightgrey);
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}

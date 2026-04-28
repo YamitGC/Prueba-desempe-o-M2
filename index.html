@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Landing Page - AC/DC </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div id="band-logo">
+            <img src="/assets/logo.jpg" alt="logo AC/DC">
+        </div>
+        <nav>
+            <ul id="band-ul">
+                <li><a href="#hero">HOME</a></li>
+                <li><a href="#events">EVENTS</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#gallery">GALLERY</a></li>
+                <li><a href="#contact">CONTACT US</a></li>
+            </ul>
+        </nav>
+        
+        <!-- Hamburger button (mobile only) -->
+        <button id="hamburger" aria-label="open menu">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+    </header>
+
+    <!-- Menú mobile overlay -->
+    <div id="mobile-menu">
+        <ul id="mobile-ul">
+            <li><a href="#hero">HOME</a></li>
+            <li><a href="#events">EVENTS</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#gallery">GALLERY</a></li>
+            <li><a href="#contact">CONTACT US</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- HERO -->
+        <section id="hero">
+            <div id="hero-content">
+                <h1>AC/DC <br> FEEL THE ROCK <br> IN YOUR VEINS </h1>
+                <a href="#events">MORE INFO</a>
+            </div>
+        </section>
+
+        <!-- TABLE EVENTS -->
+        <section id="events">
+            <h2>UPCOMING DATES</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>DATES</th>
+                        <th>CITIES</th>
+                        <th>PLACE</th>
+                        <th>SCHEDULE</th>
+                        <th>OUTSTANDING</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>10 DECEMBER</td>
+                        <td>Barranquilla</td>
+                        <td>Plaza de la Paz</td>
+                        <td>8:00PM - 12:00AM</td>
+                        <td>Fire show</td>
+                    </tr>
+                    <tr>
+                        <td>15 DECEMBER</td>
+                        <td>Cartagena</td>
+                        <td>Muelle de los Pingüinos</td>
+                        <td>9:00PM - 1:00 AM</td>
+                        <td>Special guests</td>
+                    </tr>
+                    <tr>
+                        <td>20 DECEMBER</td>
+                        <td>Santa Marta</td>
+                        <td>Bahía Outdoor</td>
+                        <td>8:00PM - 12:00AM</td>
+                        <td>Interactivity with the band</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- SECTION ABOUT THE BAND-->
+        <section id="about">
+            <div id="about-img">
+                <figure>
+                    <img src="./assets/about.jpg" alt="band image">
+                </figure>
+            </div>
+            <div id="about-text">
+                <h2>ABOUT AC/DC</h2>
+                <p>AC/DC is an Australian rock band, formed in 1973 in Australia by Scottish brothers Malcolm Young, Angus Young and Dave Evans as vocalist.</p>
+            </div>
+        </section>
+
+        <!-- GALLERY, SOME PICS OF THE BAND-->
+        <section id="gallery">
+            <h2>GALLERY</h2>
+            <div id="gallery-img">
+                <figure class="gallery-item"><img src="./assets/concert1.jpg" alt="AC/DC image"></figure>
+                <figure class="gallery-item"><img src="./assets/concert2.jpg" alt="AC/DC image"></figure>
+                <figure class="gallery-item"><img src="./assets/concert3.jpg" alt="AC/DC image"></figure>
+                <figure class="gallery-item"><img src="./assets/concert4.jpg" alt="AC/DC image"></figure>
+                <figure class="gallery-item"><img src="./assets/concert5.jpg" alt="AC/DC image"></figure>
+                <figure class="gallery-item"><img src="./assets/concert6.jpg" alt="AC/DC image"></figure>
+                <figure class="gallery-item"><img src="./assets/concert7.jpg" alt="AC/DC image"></figure>
+                <figure class="gallery-item"><img src="./assets/concert8.jpg" alt="AC/DC image"></figure>
+            </div>
+        </section>
+    </main>
+
+    <!-- PAGE FOOTER-->
+    <footer id="contact">
+        <div id="footer-grid">
+
+            <!-- Logo and description -->
+            <div class="footer-col" id="footer-mark">
+                <img id="footer-logo" src="/assets/logo.jpg" alt="logo AC/DC">
+            </div>
+
+            <!-- Links -->
+            <div class="footer-col">
+                <h3>LINKS</h3>
+                <ul>
+                    <li><a href="#hero">HOME</a></li>
+                    <li><a href="#events">EVENTS</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#gallery">GALLERY</a></li>
+                    <li><a href="#contact">CONTACT US</a></li>
+                </ul>
+            </div>
+
+            <!-- Social networks -->
+            <div class="footer-col">
+                <h3>FOLLOW US</h3>
+                <div id="social-networks">
+                    <a href="https://www.instagram.com/acdc/" aria-label="Instagram">Instagram</a>
+                    <a href="https://www.facebook.com/acdc/?locale=es_LA" aria-label="Facebook">Facebook</a>
+                    <a href="https://www.tiktok.com/@acdc" aria-label="TikTok">TikTok</a>
+                    <a href="https://www.youtube.com/acdc" aria-label="YouTube">YouTube</a>
+                </div>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-col">
+                <h3>NEWSLETTER</h3>
+                <p>Receive news and pre-orders.</p>
+                <div id="newsletter-form">
+                    <input type="email" placeholder="Tu correo electrónico">
+                    <button type="button">SUSCRIBE</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="footer-bottom">
+            <p>© 2026 AC/DC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const hamburguesa = document.getElementById('hamburger')
+        const menuMobile = document.getElementById('mobile-menu')
+        const enlacesMobile = document.querySelectorAll('#mobile-ul a')
+
+        hamburguesa.addEventListener('click', function() {
+            hamburguesa.classList.toggle('open')
+            menuMobile.classList.toggle('open')
+            document.body.classList.toggle('menu-open')
+        })
+
+        enlacesMobile.forEach(function(enlace) {
+            enlace.addEventListener('click', function() {
+                hamburguesa.classList.remove('open')
+                menuMobile.classList.remove('open')
+                document.body.classList.remove('menu-open')
+            })
+        })
+    </script>
+</body>
+</html>

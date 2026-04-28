@@ -1,0 +1,31 @@
+/* BASE- Variables, reset and body */
+
+:root {
+    --darkblack: #000000;
+    --black: #181818 ;
+    --lightblack: #202020;
+    --grey: #434343;
+    --lightgrey: #afafaf;
+    --white: #E8E8E8;
+    --red: #A30000;
+    --lightred: #c90000 ; 
+    --overlay: rgba(0, 0, 0, 0.55);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--lightblack);
+    color: var(--white);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.6;
+}

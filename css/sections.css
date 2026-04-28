@@ -1,0 +1,130 @@
+/* SECTIONS - Shared Base */
+
+main section {
+    padding: 5rem 3rem;
+}
+
+main section h2 {
+    font-size: clamp(1.6rem, 3vw, 2.5rem);
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 2.5rem;
+    letter-spacing: 1px;
+}
+
+
+/* CSS EVENTS TABLE */
+
+#events {
+    background-color: var(--black) ;
+}
+
+#events table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+#events thead tr {
+    background-color: var(--red);
+    color: var(--white);
+}
+
+#events th {
+    padding: 0.9rem 1.2rem;
+    text-align: left;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+}
+
+#events tbody tr {
+    border-bottom: 1px solid var(--red);
+    transition: background-color 0.2s;
+}
+
+#events tbody tr:hover {
+    background-color: rgba(102, 102, 102, 0.07);
+}
+
+#events td {
+    padding: 1rem 1.2rem;
+    color: var(--white);
+}
+
+#events td:first-child {
+    color: var(--white);
+    font-weight: 600;
+}
+
+/* CSS ABOUT */
+
+#about {
+    background-color: var(--lightblack);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+#about-img figure img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    transition: transform 0.4s;
+}
+
+#about-img:hover img{
+    transform: scale(1.02);
+}
+
+#about-text h2 {
+    text-align: left;
+    margin-bottom: 1rem;
+    font-size: 1.8rem;
+}
+
+#about-text p {
+    color: var(--white);
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* GALLERY */
+
+#gallery {
+    background-color: var(--black);
+    text-align: center;
+}
+
+#gallery-img {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    max-width: 1000px;
+    margin: 0 auto 2rem auto;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 6px;
+    aspect-ratio: 4/3;
+    background-color: var(--gris-oscuro);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.07);
+}
