@@ -76,7 +76,7 @@ Media queries are used to adjust:
 1. Download or clone the project repository:
 
 ```bash
-git clone https://github.com/your-username/project-name.git
+git clone https://github.com/YamitGC/Prueba-desempe-o-M2.git
 ```
 
 2. Open the project folder.
